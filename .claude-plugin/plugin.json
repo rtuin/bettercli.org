@@ -1,0 +1,13 @@
+{
+  "name": "bettercli",
+  "version": "1.0.0",
+  "description": "CLI application design guidance based on bettercli.org",
+  "author": {
+    "name": "BetterCLI contributors",
+    "url": "https://bettercli.org"
+  },
+  "homepage": "https://bettercli.org",
+  "repository": "https://github.com/BetterCLI/bettercli.org",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["cli", "design", "guide", "command-line", "best-practices"]
+}
